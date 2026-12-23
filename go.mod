@@ -3,7 +3,7 @@ module terraform-provider-omada
 go 1.26.11
 
 require (
-	github.com/Tohaker/omada-go-sdk v0.6.0
+	github.com/Tohaker/omada-go-sdk v0.7.0
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
 	github.com/hashicorp/terraform-plugin-go v0.31.0
 	github.com/hashicorp/terraform-plugin-log v0.11.0
